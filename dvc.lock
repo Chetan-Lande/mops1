@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  process_data:
+    cmd: python3 preprocess.py
+    deps:
+    - path: preprocess.py
+      hash: md5
+      md5: 230d590e262b8114c367f40e094ca130
+      size: 791
+    - path: university_survey_dataset.csv
+      hash: md5
+      md5: 7f85772b5c00fa99188d842a3807f850
+      size: 111410
+    outs:
+    - path: dataset_processed.csv
+      hash: md5
+      md5: f633681ae0f50d9bed13d306ebb1667e
+      size: 110460

@@ -1,0 +1,8 @@
+stages:
+  process_data:
+    cmd: python3 preprocess.py
+    deps:
+    - preprocess.py
+    - university_survey_dataset.csv
+    outs:
+    - dataset_processed.csv
